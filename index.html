@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Omar Al Haji — Computer Science student and aspiring software developer. Explore selected web development and software projects.">
+  <meta name="theme-color" content="#0b1020">
+  <title>Omar Al Haji | Developer Portfolio</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Omar Alhaji home"><span class="brand-mark">O</span><span>Omar Alhaji<span class="brand-dot">.</span></span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+      <div class="nav-links" id="navLinks">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#education" class="nav-link">Education</a>
+        <a href="#contact" class="nav-link nav-contact">Let's talk <span>↗</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section container" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="status-dot"></span> COMPUTER SCIENCE STUDENT · DEVELOPER</div>
+        <h1>Building useful things<br>with <span class="gradient-text">thoughtful code.</span></h1>
+        <p class="hero-description">I'm Omar Alhaji, a third-year Computer Science student at Lebanese University. I enjoy developing software, exploring new technologies, and turning ideas into practical, user-friendly applications.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">Explore my work <span>↗</span></a>
+          <a class="button button-quiet" href="#contact">Get in touch</a>
+        </div>
+        <div class="hero-meta"><span>Based in Lebanon</span><i></i><span>Open to learning & opportunities</span></div>
+      </div>
+      <div class="hero-visual" aria-label="Developer introduction graphic">
+        <div class="visual-grid"></div>
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="code-card">
+          <div class="code-top"><div class="window-dots"><b></b><b></b><b></b></div><span>developer.js</span><span class="code-live">●</span></div>
+          <div class="code-content">
+            <div><span class="code-muted">01</span> <span class="code-purple">const</span> <span class="code-blue">developer</span> = {</div>
+            <div class="indent"><span class="code-key">name</span>: <span class="code-green">'Omar Alhaji'</span>,</div>
+            <div class="indent"><span class="code-key">focus</span>: <span class="code-green">'Software Development'</span>,</div>
+            <div class="indent"><span class="code-key">mindset</span>: <span class="code-green">'Always learning'</span>,</div>
+            <div class="indent"><span class="code-key">build</span>: <span class="code-purple">true</span></div>
+            <div>};</div>
+            <div class="code-spacer"></div>
+            <div><span class="code-muted">08</span> <span class="code-comment">// Turning concepts into projects.</span></div>
+            <div><span class="code-muted">09</span> <span class="code-blue">developer</span>.<span class="code-yellow">create</span>();<span class="cursor"></span></div>
+          </div>
+        </div>
+        <div class="floating-chip chip-top"><span class="chip-icon">⌘</span> Problem solver</div>
+        <div class="floating-chip chip-bottom"><span class="chip-icon">✦</span> Always learning</div>
+      </div>
+      <a href="#about" class="scroll-cue"><span></span> SCROLL TO EXPLORE</a>
+    </section>
+
+    <section class="section container" id="about">
+      <div class="section-heading"><p class="section-kicker">01 / ABOUT</p><h2>A developer in progress.<br><span class="muted-heading">A builder by mindset.</span></h2></div>
+      <div class="about-layout">
+        <div class="about-lead"><p class="large-copy">I believe good software starts with understanding the problem, then building a solution that is clear, useful, and reliable.</p></div>
+        <div class="about-detail"><p>I'm a third-year Computer Science student at Lebanese University. Through university coursework and hands-on projects, I've been developing my foundations in programming, databases, and software development.</p><p>I'm continuing to strengthen my programming and web development skills, explore different areas of software development, and build complete, practical projects.</p><div class="about-facts"><div><strong>03+</strong><span>Web projects</span></div><div><strong>CS</strong><span>Academic foundation</span></div><div><strong>∞</strong><span>Curiosity to learn</span></div></div></div>
+      </div>
+    </section>
+
+    <section class="section container" id="skills">
+      <div class="section-heading"><p class="section-kicker">02 / TOOLKIT</p><h2>Tools I use to<br><span class="muted-heading">turn ideas into reality.</span></h2><p class="section-intro">A growing toolkit built through coursework, practice, and project work.</p></div>
+      <div class="skills-grid">
+        <article class="skill-panel"><div class="panel-icon">⌘</div><h3>Programming</h3><p>Core languages and programming foundations.</p><div class="tag-list"><span>C</span><span>Python</span><span>Java</span><span>JavaScript</span></div></article>
+        <article class="skill-panel"><div class="panel-icon">◇</div><h3>Web development</h3><p>Building responsive interfaces and interactive web experiences.</p><div class="tag-list"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>PHP</span></div></article>
+        <article class="skill-panel"><div class="panel-icon">▤</div><h3>Data & tools</h3><p>Working with data, databases, and development tools.</p><div class="tag-list"><span>SQL</span><span>MySQL</span><span>Git</span><span>GitHub</span><span>VS Code</span></div></article>
+        <article class="skill-panel"><div class="panel-icon">⌁</div><h3>Computer science</h3><p>Concepts developed through university study and practice.</p><div class="tag-list"><span>OOP</span><span>Data structures</span><span>Algorithms</span><span>Databases</span></div></article>
+      </div>
+      <p class="skills-note"><span>↗</span> I keep expanding this toolkit through focused practice and building real projects.</p>
+    </section>
+
+    <section class="section container" id="projects">
+      <div class="section-heading projects-heading"><div><p class="section-kicker">03 / SELECTED WORK</p><h2>Projects that show<br><span class="muted-heading">how I think and build.</span></h2></div><p class="section-intro">A selection of academic and independent projects. Each one helped me practice a different part of software development.</p></div>
+      <div class="projects-grid">
+        <article class="project-card project-featured">
+          <div class="project-art art-skillbridge"><div class="art-browser"><div class="browser-bar"><i></i><i></i><i></i><span>skillbridge.app</span></div><div class="browser-body"><div class="mock-nav">skillbridge <span>Explore&nbsp;&nbsp; Freelancers&nbsp;&nbsp; Dashboard</span></div><div class="mock-title">Find the right talent<br><em>for your next project.</em></div><div class="mock-button">Explore projects ↗</div><div class="mock-cards"><b></b><b></b><b></b></div></div></div><span class="art-label">01 / MARKETPLACE</span></div>
+          <div class="project-info"><div class="project-topline"><span>FREELANCING MARKETPLACE</span><span>2026</span></div><h3>SkillBridge</h3><p>A frontend marketplace demo where clients can explore projects and freelancers can present their skills, post projects, and submit proposals.</p><div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>LocalStorage</span></div><div class="project-links"><a href="https://omar-alhaji.github.io/SkillBridge/" target="_blank" rel="noopener">Live demo ↗</a><a href="https://github.com/omar-alhaji/SkillBridge" target="_blank" rel="noopener">Source code ↗</a></div></div>
+        </article>
+        <article class="project-card">
+          <div class="project-art art-drive"><div class="drive-window"><div class="drive-brand">DRIVENOW <span>CAR RENTAL</span></div><div class="drive-car">◢</div><div class="drive-lines"><b></b><b></b><b></b></div><div class="drive-cta">Find your ride →</div></div><span class="art-label">02 / BOOKING EXPERIENCE</span></div>
+          <div class="project-info"><div class="project-topline"><span>CAR RENTAL WEBSITE</span><span>2026</span></div><h3>DriveNow</h3><p>A responsive car rental interface with vehicle browsing, search and filters, booking calculations, and locally stored booking history.</p><div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div><div class="project-links"><a href="https://omar-alhaji.github.io/DriveNow-Car-Rental/" target="_blank" rel="noopener">Live demo ↗</a><a href="https://github.com/omar-alhaji/DriveNow-Car-Rental" target="_blank" rel="noopener">Source code ↗</a></div></div>
+        </article>
+        <article class="project-card">
+          <div class="project-art art-cafe"><div class="cafe-menu"><span>OLIVE & BEAN</span><strong>Good food.<br>Good moments.</strong><i>FRESH · SIMPLE · DELICIOUS</i><div class="cafe-dish">◉</div></div><span class="art-label">03 / BRAND EXPERIENCE</span></div>
+          <div class="project-info"><div class="project-topline"><span>CAFÉ WEBSITE</span><span>2026</span></div><h3>Olive & Bean Café</h3><p>A responsive café website featuring menu categories and a reservation demo with browser-based data persistence.</p><div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div><div class="project-links"><a href="https://omar-alhaji.github.io/Olive-Bean-Cafe/" target="_blank" rel="noopener">Live demo ↗</a><a href="https://github.com/omar-alhaji/Olive-Bean-Cafe" target="_blank" rel="noopener">Source code ↗</a></div></div>
+        </article>
+        <article class="project-card project-wide">
+          <div class="project-art art-exam"><div class="exam-ui"><div class="exam-side"><b>O</b><i></i><i></i><i></i></div><div class="exam-main"><span>STUDENT DASHBOARD</span><strong>Welcome back</strong><div class="exam-stat"><b></b><b></b><b></b></div><div class="exam-row"></div><div class="exam-row short"></div></div></div><span class="art-label">04 / FULL-STACK BASICS</span></div>
+          <div class="project-info"><div class="project-topline"><span>ONLINE EXAMINATION SYSTEM</span><span>2026</span></div><h3>Online Examination System</h3><p>A PHP and MySQL web application with user registration and login, exam participation, timed tests, results, and result history. Designed to run locally with XAMPP.</p><div class="project-tags"><span>PHP</span><span>MySQL</span><span>HTML</span><span>CSS</span><span>JavaScript</span></div><div class="project-links"><a href="https://github.com/omar-alhaji/Online-Examination-System" target="_blank" rel="noopener">Source code ↗</a><span class="local-note">Local demo · XAMPP</span></div></div>
+        </article>
+      </div>
+      <p class="project-disclaimer">Project descriptions reflect the implemented demo features. Some browser-based projects use LocalStorage and do not include production authentication or a live backend.</p>
+    </section>
+
+    <section class="section container" id="education">
+      <div class="section-heading"><p class="section-kicker">04 / EDUCATION</p><h2>Learning the foundations<br><span class="muted-heading">behind the code.</span></h2></div>
+      <div class="education-card"><div class="edu-mark">LU</div><div class="edu-content"><span class="edu-period">CURRENT STUDIES</span><h3>Lebanese University</h3><p class="edu-degree">Bachelor's studies in Computer Science</p><p>Third-year student building a foundation in programming, object-oriented concepts, data structures, algorithms, databases, operating systems, and software engineering.</p></div><div class="edu-side">COMPUTER<br>SCIENCE</div></div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="container contact-inner"><p class="section-kicker">05 / CONTACT</p><h2>Have an idea?<br><span class="gradient-text">Let's build something.</span></h2><p class="contact-copy">I'm interested in learning, collaborating, and exploring opportunities where I can contribute and keep growing as a developer.</p><div class="contact-actions"><a class="button button-primary" href="mailto:omaralhaji877@gmail.com" id="emailLink">Email me <span>↗</span></a><a class="button button-outline" href="https://github.com/omar-alhaji" target="_blank" rel="noopener">GitHub profile ↗</a></div><p class="contact-hint">Before publishing, replace the email placeholder with your preferred contact address.</p></div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="container footer-inner"><a class="brand" href="#home"><span class="brand-mark">O</span><span>Omar Alhaji<span class="brand-dot">.</span></span></a><p>Designed & built with care. © <span id="year"></span> Omar Alhaji</p><a href="#home" class="back-top">Back to top ↑</a></div></footer>
+</body>
+</html>
